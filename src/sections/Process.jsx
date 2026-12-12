@@ -4,8 +4,8 @@ import AnimatedHeaderSection from "../components/AnimatedHeaderSection";
 
 const steps = [
   {
-    title: "Free 30-min call",
-    text: "You show me how your team works today. I tell you honestly what to build, what to skip, and what it would cost.",
+    title: "Discovery",
+    text: "We map how your team works today and agree on what to build first, what to skip, and what it will take.",
   },
   {
     title: "Clear plan & fixed quote",

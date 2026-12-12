@@ -49,12 +49,12 @@ const Contact = () => {
             </div>
             <a
               className="social-link group"
-              href={`mailto:${email}?subject=${encodeURIComponent("Free 30-min call")}&body=${encodeURIComponent("Hi Abdelrahman, I'd like to book the free 30-minute call.\n\nBest times for me:\nMy timezone:\n")}`}
+              href={`mailto:${email}?subject=${encodeURIComponent("New project")}&body=${encodeURIComponent("Hi Abdelrahman,\n\nCompany:\nWhat we need built:\nTimeline:\n")}`}
             >
-              <h2>Book a free 30-min call ↗</h2>
+              <h2>Start a project ↗</h2>
               <div className="w-full h-px my-2 bg-white/30" />
               <p className="text-xl normal-case md:text-2xl lg:text-3xl text-white/70 group-hover:text-white transition-colors">
-                No pitch. We look at how your team works and what is worth building.
+                Tell me what you need built. You get a clear scope, timeline and fixed quote.
               </p>
             </a>
             <a
