@@ -12,7 +12,7 @@ designed around how your team actually works.`;
     <section id="home" className="flex flex-col justify-end min-h-screen">
       <AnimatedHeaderSection
         subTitle={"Full-Stack Developer · Business Systems · Available for projects"}
-        title={"ABDELRAHMAN"}
+        title={"ABDELRAHMAN MOUNIR"}
         text={text}
         textColor={"text-black"}
       />

@@ -3,6 +3,7 @@ import AnimatedHeaderSection from "../components/AnimatedHeaderSection";
 import Marquee from "../components/Marquee";
 import { socials, email } from "../constants";
 import gsap from "gsap";
+import ProjectForm from "../components/ProjectForm";
 
 const Contact = () => {
   const text = `Still running your business on spreadsheets?
@@ -43,6 +44,19 @@ const Contact = () => {
         />
         <div className="flex px-6 md:px-10 font-light text-white uppercase lg:text-[32px] text-[26px] leading-none mb-10">
           <div className="flex flex-col w-full gap-10">
+            <div className="normal-case">
+              <ProjectForm />
+            </div>
+            <a
+              className="social-link group"
+              href={`mailto:${email}?subject=${encodeURIComponent("Free 30-min call")}&body=${encodeURIComponent("Hi Abdelrahman, I'd like to book the free 30-minute call.\n\nBest times for me:\nMy timezone:\n")}`}
+            >
+              <h2>Book a free 30-min call ↗</h2>
+              <div className="w-full h-px my-2 bg-white/30" />
+              <p className="text-xl normal-case md:text-2xl lg:text-3xl text-white/70 group-hover:text-white transition-colors">
+                No pitch. We look at how your team works and what is worth building.
+              </p>
+            </a>
             <a
               className="social-link group"
               href={`mailto:${email}?subject=${encodeURIComponent("New project")}`}

@@ -8,7 +8,7 @@ const About = () => {
   const text = `Engineering depth with a designer's eye.
     I care about systems that save real time,
     and interfaces people actually enjoy using.`;
-  const aboutText = `I'm Abdelrahman Nounir, a full-stack developer who builds custom business systems: finance platforms, field-operations software, clinic ERPs and online stores.
+  const aboutText = `I'm Abdelrahman Mounir, a full-stack developer who builds custom business systems: finance platforms, field-operations software, clinic ERPs and online stores.
 I work end to end, from the database and API to the screen your team uses every day, with Next.js, React, TypeScript, NestJS, Laravel, PostgreSQL and MySQL.
 I work remotely with clients worldwide and I'm available for new projects.`;
   const imgRef = useRef(null);
@@ -48,7 +48,7 @@ I work remotely with clients worldwide and I'm available for new projects.`;
         <img
           ref={imgRef}
           src="images/0301CF5D-6D7F-4B2C-A151-3E7E8F24999A_1_105_c.jpeg"
-          alt="Abdelrahman Nounir, full-stack developer"
+          alt="Abdelrahman Mounir, full-stack developer"
           className="w-md rounded-3xl"
         />
         <AnimatedTextLines text={aboutText} className={"w-full"} />

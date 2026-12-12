@@ -8,6 +8,8 @@ import About from "./sections/About";
 import Works from "./sections/Works";
 import ContactSummary from "./sections/ContactSummary";
 import Contact from "./sections/Contact";
+import Process from "./sections/Process";
+import FloatingCTA from "./components/FloatingCTA";
 import { useProgress } from "@react-three/drei";
 
 const App = () => {
@@ -46,9 +48,11 @@ const App = () => {
         <Services />
         <About />
         <Works />
+        <Process />
         <ContactSummary />
         <Contact />
       </div>
+      {isReady && <FloatingCTA />}
     </ReactLenis>
   );
 };

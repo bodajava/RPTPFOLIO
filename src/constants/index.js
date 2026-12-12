@@ -36,6 +36,7 @@ export const projects = [
   {
     id: 10,
     name: "Harvest | Finance Platform",
+    demo: true,
     description:
       "Financial planning platform for a food manufacturer: budgets, forecasts, product costing from recipes, Excel imports with validation, locked periods and a full audit log.",
     href: "https://frontend-x2mn.vercel.app/dashboard/",
@@ -45,12 +46,12 @@ export const projects = [
       { id: 1, name: "Next.js" },
       { id: 2, name: "NestJS" },
       { id: 3, name: "Prisma · MySQL" },
-      { id: 4, name: "Live demo" },
     ],
   },
   {
     id: 11,
     name: "IPCMS | Field Operations",
+    demo: true,
     description:
       "Operations system for a pest-control company: leads, quotes, contracts, scheduling, technician visits, bait-station maps, invoicing and role-based access.",
     href: "https://frontend-1lcx.vercel.app/en",
@@ -60,12 +61,12 @@ export const projects = [
       { id: 1, name: "Next.js" },
       { id: 2, name: "NestJS" },
       { id: 3, name: "Real-time" },
-      { id: 4, name: "Live demo" },
     ],
   },
   {
     id: 12,
     name: "MedCore | Clinic ERP",
+    demo: true,
     description:
       "Clinic and hospital system: patients and records, appointments across branches, video visits, lab, pharmacy, billing, insurance and a patient portal.",
     href: "https://frontend-six-bice-15.vercel.app/",
@@ -75,7 +76,6 @@ export const projects = [
       { id: 1, name: "Next.js" },
       { id: 2, name: "Laravel" },
       { id: 3, name: "Multi-tenant" },
-      { id: 4, name: "Live demo" },
     ],
   },
   {
