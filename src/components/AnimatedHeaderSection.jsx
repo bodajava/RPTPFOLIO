@@ -52,7 +52,9 @@ const AnimatedHeaderSection = ({
           </p>
           <div className="px-6 md:px-10">
             <h1
-              className={`flex flex-col gap-12 uppercase banner-text-responsive sm:gap-16 md:block ${textColor}`}
+              className={`flex flex-col gap-12 uppercase banner-text-responsive sm:gap-16 md:block ${
+                titleParts.length > 1 ? "md:!leading-[0.95]" : ""
+              } ${textColor}`}
             >
               {titleParts.map((part, index) => (
                 <span key={index}>{part} </span>
