@@ -6,11 +6,11 @@ import gsap from "gsap";
 
 const About = () => {
   const text = `Engineering depth with a designer's eye.
-    I care about measurable performance, maintainable systems,
-    accessible motion, and products people enjoy using.`;
-  const aboutText = `I'm Abdelrahman Nounir, a frontend-focused full-stack engineer based in Giza, Egypt. I build production-ready digital products for businesses—from bilingual marketing platforms and conversion flows to e-commerce systems and real-time APIs.
-My strongest work combines React, Next.js, TypeScript, GSAP and thoughtful UI engineering. When a product needs deeper infrastructure, I work across Node.js, NestJS, PostgreSQL, MongoDB, authentication, WebSockets and testing.
-I am currently available for freelance collaborations and full-time frontend or full-stack opportunities.`;
+    I care about systems that save real time,
+    and interfaces people actually enjoy using.`;
+  const aboutText = `I'm Abdelrahman Nounir, a full-stack developer who builds custom business systems: finance platforms, field-operations software, clinic ERPs and online stores.
+I work end to end, from the database and API to the screen your team uses every day, with Next.js, React, TypeScript, NestJS, Laravel, PostgreSQL and MySQL.
+I work remotely with clients worldwide and I'm available for new projects.`;
   const imgRef = useRef(null);
   useGSAP(() => {
     gsap.to("#about", {
@@ -48,7 +48,7 @@ I am currently available for freelance collaborations and full-time frontend or 
         <img
           ref={imgRef}
           src="images/0301CF5D-6D7F-4B2C-A151-3E7E8F24999A_1_105_c.jpeg"
-          alt="Abdelrahman Nounir, frontend engineer"
+          alt="Abdelrahman Nounir, full-stack developer"
           className="w-md rounded-3xl"
         />
         <AnimatedTextLines text={aboutText} className={"w-full"} />

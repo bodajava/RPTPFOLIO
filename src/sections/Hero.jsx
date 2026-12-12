@@ -5,13 +5,13 @@ import { useMediaQuery } from "react-responsive";
 import AnimatedHeaderSection from "../components/AnimatedHeaderSection";
 const Hero = () => {
   const isMobile = useMediaQuery({ maxWidth: 853 });
-  const text = `I turn ambitious ideas into fast, accessible products—
-from expressive interfaces and motion systems
-to secure APIs and production-ready platforms.`;
+  const text = `I build custom systems and websites for growing businesses:
+ERP, dashboards, online stores and automation,
+designed around how your team actually works.`;
   return (
     <section id="home" className="flex flex-col justify-end min-h-screen">
       <AnimatedHeaderSection
-        subTitle={"Frontend Engineer · Full-Stack Capable · Open to Work"}
+        subTitle={"Full-Stack Developer · Business Systems · Available for projects"}
         title={"ABDELRAHMAN"}
         text={text}
         textColor={"text-black"}

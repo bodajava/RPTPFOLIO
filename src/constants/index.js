@@ -1,83 +1,112 @@
+export const email = "bbido761@gmail.com";
 // index.js
 export const servicesData = [
   {
-    title: "Full-Stack Web Development",
+    title: "Business Systems",
     description:
-      "I build robust, secure, and highly optimized web applications from backend logic to interactive frontend user interfaces, ensuring high performance, security, and seamless scale.",
+      "Custom software that replaces spreadsheets and scattered apps: one system for your operations, finance or clinic, built around how your team already works.",
     items: [
-      {
-        title: "React & Next.js Ecosystem",
-        description: "(NextJS, React.js, Context API, Redux Toolkit)",
-      },
-      {
-        title: "Server & API Architectures",
-        description: "(Node.js, Express, NestJS, RESTful APIs, WebSockets/Socket.io)",
-      },
-      {
-        title: "Database Engineering & ORMs",
-        description: "(SQL, NoSQL, MongoDB, PostgreSQL, Mongoose, Prisma)",
-      },
+      { title: "ERP & Operations", description: "(orders, inventory, scheduling, field teams)" },
+      { title: "Finance & Planning", description: "(budgets, forecasts, costing, approvals)" },
+      { title: "Dashboards & Reports", description: "(live numbers, exports, role-based access)" },
     ],
   },
   {
-    title: "Backend & System Design",
+    title: "Websites & Online Stores",
     description:
-      "Designing scalable server-side systems, modular routing layers, and secure databases built to handle complex business requirements and high traffic load.",
+      "Fast, bilingual websites and stores that make a business look as serious as it is, and turn visitors into orders and leads.",
     items: [
-      {
-        title: "Security & Auth Protocols",
-        description: "(JWT, bcrypt hashing, Session-based authentication, Role-based auth)",
-      },
-      {
-        title: "Data Integrity & Uploads",
-        description: "(Multer image uploading, validation pipelines, data sanitization)",
-      },
-      {
-        title: "Clean Folder Architecture",
-        description: "(Modular configurations, bootstrap structures, scalable directories)",
-      },
+      { title: "Company Websites", description: "(Next.js, SEO, Arabic + English)" },
+      { title: "E-commerce", description: "(catalogue, cart, payments, order tracking)" },
+      { title: "Admin Dashboards", description: "(manage products, orders and customers)" },
     ],
   },
   {
-    title: "UI/UX Engineering",
+    title: "Integrations & Automation",
     description:
-      "Bridging the gap between design and high-end interactive systems. I translate complex Figma layouts into fluid, modern, responsive, and fully interactive web experiences.",
+      "Connect the tools you already pay for and remove the copy-paste work between them.",
     items: [
-      {
-        title: "Interactive Components",
-        description: "(GSAP, Framer Motion, micro-animations, scroll triggers)",
-      },
-      {
-        title: "Responsive Design",
-        description: "(Mobile-first fluid layouts, flexbox, dynamic CSS grids)",
-      },
-      {
-        title: "Modern Styling Systems",
-        description: "(Tailwind CSS, Vanilla CSS, Styled Components)",
-      },
-    ],
-  },
-  {
-    title: "Performance & Optimization",
-    description:
-      "Optimizing system responsiveness and asset load times to ensure lightning-fast experiences and standard Lighthouse scores.",
-    items: [
-      {
-        title: "System Performance",
-        description: "(Image compression, lazy loading, code splitting, caching)",
-      },
-      {
-        title: "SEO & Accessibility",
-        description: "(Semantic HTML, WCAG compliance, metadata automation)",
-      },
-      {
-        title: "API Verification & QA",
-        description: "(Postman testing, debugging tools, multi-environment configurations)",
-      },
+      { title: "Excel & Data Imports", description: "(validated uploads, no broken sheets)" },
+      { title: "APIs & Real-time", description: "(REST, GraphQL, WebSockets, webhooks)" },
+      { title: "Notifications", description: "(email, push, WhatsApp-style alerts)" },
     ],
   },
 ];
 export const projects = [
+  {
+    id: 10,
+    name: "Harvest | Finance Platform",
+    description:
+      "Financial planning platform for a food manufacturer: budgets, forecasts, product costing from recipes, Excel imports with validation, locked periods and a full audit log.",
+    href: "https://frontend-x2mn.vercel.app/dashboard/",
+    image: "/assets/projects/harvest.jpg",
+    bgImage: "/assets/backgrounds/table.jpg",
+    frameworks: [
+      { id: 1, name: "Next.js" },
+      { id: 2, name: "NestJS" },
+      { id: 3, name: "Prisma · MySQL" },
+      { id: 4, name: "Live demo" },
+    ],
+  },
+  {
+    id: 11,
+    name: "IPCMS | Field Operations",
+    description:
+      "Operations system for a pest-control company: leads, quotes, contracts, scheduling, technician visits, bait-station maps, invoicing and role-based access.",
+    href: "https://frontend-1lcx.vercel.app/en",
+    image: "/assets/projects/ipcms.jpg",
+    bgImage: "/assets/backgrounds/map.jpg",
+    frameworks: [
+      { id: 1, name: "Next.js" },
+      { id: 2, name: "NestJS" },
+      { id: 3, name: "Real-time" },
+      { id: 4, name: "Live demo" },
+    ],
+  },
+  {
+    id: 12,
+    name: "MedCore | Clinic ERP",
+    description:
+      "Clinic and hospital system: patients and records, appointments across branches, video visits, lab, pharmacy, billing, insurance and a patient portal.",
+    href: "https://frontend-six-bice-15.vercel.app/",
+    image: "/assets/projects/medcore.jpg",
+    bgImage: "/assets/backgrounds/curtains.jpg",
+    frameworks: [
+      { id: 1, name: "Next.js" },
+      { id: 2, name: "Laravel" },
+      { id: 3, name: "Multi-tenant" },
+      { id: 4, name: "Live demo" },
+    ],
+  },
+  {
+    id: 13,
+    name: "Unzur | Online Store",
+    description:
+      "Bilingual store for sculptural furniture and lighting, with its own admin dashboard, orders, emails and push notifications.",
+    href: "https://unzur.net/",
+    image: "/assets/projects/unzur.jpg",
+    bgImage: "/assets/backgrounds/poster.jpg",
+    frameworks: [
+      { id: 1, name: "Next.js" },
+      { id: 2, name: "NestJS" },
+      { id: 3, name: "PostgreSQL" },
+      { id: 4, name: "Arabic + English" },
+    ],
+  },
+  {
+    id: 14,
+    name: "Di Barista | Coffee Brand",
+    description:
+      "Online store for a specialty coffee roaster: product catalogue, cart, order tracking and an Arabic version.",
+    href: "https://dibarista.com/",
+    image: "/assets/projects/dibarista.jpg",
+    bgImage: "/assets/backgrounds/blanket.jpg",
+    frameworks: [
+      { id: 1, name: "E-commerce" },
+      { id: 2, name: "Order tracking" },
+      { id: 3, name: "Arabic + English" },
+    ],
+  },
   {
     id: 9,
     name: "Golden Grain Global",
@@ -97,7 +126,7 @@ export const projects = [
     id: 7,
     name: "Grosha | Premium Exports",
     description:
-      "Giza, Egypt's premier IQF frozen food supplier website. Features highly polished, elegant editorial layouts presenting frozen vegetables & fruits, automated quoting system, and global logistics hub network maps.",
+      "Website for an IQF frozen food exporter. Features highly polished, elegant editorial layouts presenting frozen vegetables & fruits, automated quoting system, and global logistics hub network maps.",
     href: "https://grosha.vercel.app/",
     image: "/assets/projects/grosha.png",
     bgImage: "/assets/backgrounds/map.jpg",
@@ -209,7 +238,7 @@ export const projects = [
   },
 ];
 export const socials = [
-  { name: "Instagram", href: "https://www.instagram.com/a_b_d_e_l_r_h_m_a_n_123/" },
+  { name: "Instagram", href: "https://www.instagram.com/abdelrhman.systems/" },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/abdelrhman-mounier-b62426369/" },
   { name: "GitHub", href: "https://github.com/bodajava" },
 ];

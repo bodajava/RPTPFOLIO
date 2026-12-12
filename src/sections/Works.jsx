@@ -10,9 +10,9 @@ const Works = () => {
   const previewRef = useRef(null);
 
   const [currentIndex, setCurrentIndex] = useState(null);
-  const text = `Selected products built around real business needs—
-    conversion, performance, maintainability,
-    and memorable user experience.`;
+  const text = `Business systems and websites built for real companies.
+    The first three are live demos with sample data:
+    open them and click around.`;
 
   const mouse = useRef({ x: 0, y: 0 });
   const moveX = useRef(null);
@@ -102,7 +102,7 @@ const Works = () => {
   return (
     <section id="work" className="flex flex-col min-h-screen">
       <AnimatedHeaderSection
-        subTitle={"Selected product work · live and in production"}
+        subTitle={"Selected work · click any project to open it"}
         title={"Works"}
         text={text}
         textColor={"text-black"}
@@ -167,7 +167,7 @@ const Works = () => {
         {/* desktop Flaoting preview image */}
         <div
           ref={previewRef}
-          className="fixed -top-2/6 left-0 z-50 overflow-hidden border-8 border-black pointer-events-none w-[960px] md:block hidden opacity-0"
+          className="fixed -top-2/6 left-0 z-50 overflow-hidden border-8 border-black pointer-events-none w-[min(960px,60vw)] md:block hidden opacity-0"
         >
           {currentIndex !== null && (
             <img

@@ -1,19 +1,19 @@
 import { useGSAP } from "@gsap/react";
 import AnimatedHeaderSection from "../components/AnimatedHeaderSection";
 import Marquee from "../components/Marquee";
-import { socials } from "../constants";
+import { socials, email } from "../constants";
 import gsap from "gsap";
 
 const Contact = () => {
-  const text = `Hiring for a frontend or full-stack role?
-    Building a product that needs engineering and motion?
-    Let's talk about the outcome you need.`;
+  const text = `Still running your business on spreadsheets?
+    Need a website or system that matches your size?
+    Tell me what you need. I reply within 24 hours.`;
   const items = [
-    "available for select projects",
-    "frontend engineering",
-    "full-stack products",
-    "motion with purpose",
-    "let's build something useful",
+    "business systems",
+    "websites & online stores",
+    "dashboards",
+    "automation",
+    "available for projects",
   ];
   useGSAP(() => {
     gsap.from(".social-link", {
@@ -35,31 +35,41 @@ const Contact = () => {
     >
       <div>
         <AnimatedHeaderSection
-          subTitle={"Available for freelance and full-time opportunities"}
+          subTitle={"Available for new projects"}
           title={"Contact"}
           text={text}
           textColor={"text-white"}
           withScrollTrigger={true}
         />
-        <div className="flex px-10 font-light text-white uppercase lg:text-[32px] text-[26px] leading-none mb-10">
+        <div className="flex px-6 md:px-10 font-light text-white uppercase lg:text-[32px] text-[26px] leading-none mb-10">
           <div className="flex flex-col w-full gap-10">
+            <a
+              className="social-link group"
+              href={`mailto:${email}?subject=${encodeURIComponent("New project")}`}
+            >
+              <h2>E-mail ↗</h2>
+              <div className="w-full h-px my-2 bg-white/30" />
+              <p className="text-xl normal-case break-all md:text-2xl lg:text-3xl text-white/70 group-hover:text-white transition-colors">
+                {email}
+              </p>
+            </a>
             <a
               className="social-link group"
               href="https://www.linkedin.com/in/abdelrhman-mounier-b62426369/"
               target="_blank"
               rel="noreferrer"
             >
-              <h2>Start a conversation ↗</h2>
+              <h2>LinkedIn ↗</h2>
               <div className="w-full h-px my-2 bg-white/30" />
               <p className="text-xl normal-case md:text-2xl lg:text-3xl text-white/70 group-hover:text-white transition-colors">
-                Message me on LinkedIn with your role, project, or challenge.
+                Send me your project or the problem you want solved.
               </p>
             </a>
             <div className="social-link">
               <h2>Location</h2>
               <div className="w-full h-px my-2 bg-white/30" />
-              <p className="text-xl capitalize md:text-2xl lg:text-3xl">
-                Giza, Egypt
+              <p className="text-xl normal-case md:text-2xl lg:text-3xl">
+                Remote · working with clients worldwide
               </p>
             </div>
             <div className="social-link">
